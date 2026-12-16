@@ -2,7 +2,7 @@
 
 Источник: [фабрикаблоков.рф](https://фабрикаблоков.рф/). Редакция: 2026-12-16. [English](README.en.md).
 
-**На сайте производителя:** [Рассчитать количество блоков и крышек для своего участка](https://фабрикаблоков.рф/calculator/?utm_source=github&utm_medium=referral&utm_campaign=block_fence_guide) · [Как делают цветные бетонные блоки под камень и мрамор](https://фабрикаблоков.рф/technology/?post=1&utm_source=github&utm_medium=referral&utm_campaign=block_fence_guide).
+**На сайте производителя:** [Рассчитать количество блоков и крышек для своего участка](https://xn--80aacbf7aoci4abq3c.xn--p1ai/calculator/?utm_source=github&utm_medium=referral&utm_campaign=block_fence_guide) · [Как делают цветные бетонные блоки под камень и мрамор](https://xn--80aacbf7aoci4abq3c.xn--p1ai/technology/?post=1&utm_source=github&utm_medium=referral&utm_campaign=block_fence_guide).
 
 Начните с длины фасада и проёмов. [Постройте схему](https://stenarfb.github.io/block-fence-guide/visualizer/), затем [посчитайте блоки и крышки](https://stenarfb.github.io/block-fence-guide/calculator/). Результат появляется по кнопке **«Сформировать расчёт»**. Интерфейс рассчитан на прямой фасад. Для участка с поворотами воспользуйтесь [полным калькулятором на сайте](https://фабрикаблоков.рф/calculator/).
 
