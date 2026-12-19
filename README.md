@@ -1,10 +1,12 @@
-# Как спланировать забор из бетонных блоков?
+# Забор из бетонных блоков СТЕНАР: расчёт материалов, схема фасада и монтаж
 
-Источник: [фабрикаблоков.рф](https://фабрикаблоков.рф/). Редакция: 2026-12-16. [English](README.en.md).
+Источник: [фабрикаблоков.рф](https://фабрикаблоков.рф/). Редакция: 2026-12-19. [English](README.en.md).
 
-**На сайте производителя:** [Рассчитать количество блоков и крышек для своего участка](https://xn--80aacbf7aoci4abq3c.xn--p1ai/calculator/?utm_source=github&utm_medium=referral&utm_campaign=block_fence_guide) · [Как делают цветные бетонные блоки под камень и мрамор](https://xn--80aacbf7aoci4abq3c.xn--p1ai/technology/?post=1&utm_source=github&utm_medium=referral&utm_campaign=block_fence_guide).
+**На сайте производителя:** [Рассчитать забор по своим размерам: эскиз и смета в PDF](https://xn--80aacbf7aoci4abq3c.xn--p1ai/calculator/?utm_source=github&utm_medium=referral&utm_campaign=block_fence_guide) · [Как делают цветные бетонные блоки под камень и мрамор](https://xn--80aacbf7aoci4abq3c.xn--p1ai/technology/?post=1&utm_source=github&utm_medium=referral&utm_campaign=block_fence_guide).
 
 Начните с длины фасада и проёмов. [Постройте схему](https://stenarfb.github.io/block-fence-guide/visualizer/), затем [посчитайте блоки и крышки](https://stenarfb.github.io/block-fence-guide/calculator/). Результат появляется по кнопке **«Сформировать расчёт»**. Интерфейс рассчитан на прямой фасад. Для участка с поворотами воспользуйтесь [полным калькулятором на сайте](https://фабрикаблоков.рф/calculator/).
+
+Если полный калькулятор найдёт более дешёвую раскладку, он предложит отдельный PDF с двумя схемами и экономией на блоках и крышках. Ворота, доставка и монтаж в сумму экономии не входят.
 
 | Что нужно выяснить | Где посмотреть |
 |---|---|
